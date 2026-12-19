@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:pineda-etal-2026-question-9-1-weighted-spinal-fiedler:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/SpectralGraph/SpinalWeightedFiedlerRefutation.lean"
+      },
+      "lineage": "collected:pineda-etal-2026-question-9-1-weighted-spinal-fiedler:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler",
+      "scope": "in_scope",
+      "statement": "Join arms of lengths $k,k,m$ at a root $r$, where $m>k\\geq1$. Give the short arms weight~$1$ on every edge and the long arm weight~$W>0$ on every edge. The vector $u$ with values $\\phi_k$ and $-\\phi_k$ on the two short arms and zero elsewhere is Fiedler precisely when $W\\geq\\nu_k/\\nu_m$. At equality $\\lambda_2=\\nu_k$ has multiplicity two. For $W>\\nu_k/\\nu_m$, $\\lambda_2=\\nu_k$ is simple and the two short tips are the unique extrema of $u$, at distance $2k$ in diameter $m+k$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A three-arm answer to Pineda Montoya et al.'s weighted spinal-tree question from the Berman–Förster example",
+      "toolchain": null,
+      "version": 3,
+      "work": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:pineda-etal-2026-question-9-1-weighted-spinal-fiedler:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/SpectralGraph/SpinalWeightedFiedlerRefutation.lean"
+      },
+      "lineage": "collected:pineda-etal-2026-question-9-1-weighted-spinal-fiedler:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler",
+      "scope": "in_scope",
+      "statement": "Both alternatives of Question~9.1 have a negative answer. For every $\\epsilon>0$ there are examples with a simple Fiedler value, weights constant along a pendant path of length at least two, and extremal distance less than $\\epsilon$ times the diameter. There are also examples with all weights in $[1,1+\\epsilon)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A three-arm answer to Pineda Montoya et al.'s weighted spinal-tree question from the Berman–Förster example",
+      "toolchain": null,
+      "version": 3,
+      "work": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:pineda-etal-2026-question-9-1-weighted-spinal-fiedler:3:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/SpectralGraph/SpinalWeightedFiedlerRefutation.lean"
+      },
+      "lineage": "collected:pineda-etal-2026-question-9-1-weighted-spinal-fiedler:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler",
+      "scope": "in_scope",
+      "statement": "Let $s_n$ and $t_n$ denote the numbers of unlabelled spinal trees and of all unlabelled trees on $n\\geq2$ vertices, respectively. Then\n\\[\n \\frac{s_n}{t_n}\\leq 42(5/2)^n\\frac{n!}{n^{n-2}}\n   =O\\!\\left(n^{5/2}(5/(2e))^n\\right).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A three-arm answer to Pineda Montoya et al.'s weighted spinal-tree question from the Berman–Förster example",
+      "toolchain": null,
+      "version": 3,
+      "work": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler"
+    }
+  ]
+}

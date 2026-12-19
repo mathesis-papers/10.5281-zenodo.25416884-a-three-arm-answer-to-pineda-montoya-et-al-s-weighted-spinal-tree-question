@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 71580,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "5ec283fc6c5a75936e6f44506446389a664b9f6dbc0c18e5d7931badc17670ac",
+      "sha256": "5ec283fc6c5a75936e6f44506446389a664b9f6dbc0c18e5d7931badc17670ac"
+    },
+    "source": {
+      "bytes": 8575,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "1ff3b5215d16916d44ad2de748b589f6ac433f89ad1753d421f55753624ba494",
+      "sha256": "1ff3b5215d16916d44ad2de748b589f6ac433f89ad1753d421f55753624ba494"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Question 9.1 of Pineda Montoya, Gallego González, Porras Barrera and Rúa Muñoz (arXiv:2612.02764v1, §9, p. 17) has a negative answer for weights constant along each pendant path and hence for arbitrary positive weights, by specializing Kirkland, Neumann and Shader's 1998 construction to the five-vertex tree drawn by Berman and Förster in 2005. For a tree with two equal short arms and one longer arm, we give the exact weight threshold for the antisymmetric short-arm mode to be Fiedler. Above the threshold the Fiedler value is simple and the ratio of extremal distance to diameter can be arbitrarily small. A separate counting argument shows that the proportion of unlabelled spinal trees decays exponentially.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/SpectralGraph/SpinalWeightedFiedlerRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 71580,
+      "sha256": "5ec283fc6c5a75936e6f44506446389a664b9f6dbc0c18e5d7931badc17670ac",
+      "url": "/api/v1/collected-papers/pineda-etal-2026-question-9-1-weighted-spinal-fiedler/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T12:01:06.706704230Z",
+    "record": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler",
+    "repository_name": "10.5281-zenodo.25416884-a-three-arm-answer-to-pineda-montoya-et-al-s-weighted-spinal-tree-question",
+    "source": {
+      "bytes": 8575,
+      "sha256": "1ff3b5215d16916d44ad2de748b589f6ac433f89ad1753d421f55753624ba494",
+      "url": "/api/v1/collected-papers/pineda-etal-2026-question-9-1-weighted-spinal-fiedler/files/source?version=3"
+    },
+    "title": "A three-arm answer to Pineda Montoya et al.'s weighted spinal-tree question from the Berman–Förster example",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T12:01:06.706704230Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler"
+  }
+}
